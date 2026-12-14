@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Remindly",
+    "slug": "remindly",
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
